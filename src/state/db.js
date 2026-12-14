@@ -20,7 +20,7 @@ export const DEFAULT_SETTINGS = {
     volume: 0.7,
     vibrate: true
   },
-  theme: 'light',
+  theme: 'pixel',
   musicLink: true,
   playlistOrder: []
 }

@@ -36,7 +36,7 @@ describe('settings', () => {
     expect(s.pomodoro.focusSec).toBe(50 * 60)
     expect(s.pomodoro.shortSec).toBe(5 * 60) // untouched nested value kept
     expect(s.sound.volume).toBe(0.3)
-    expect(s.theme).toBe('light') // untouched top-level kept
+    expect(s.theme).toBe('pixel') // untouched top-level kept
   })
 
   it('survives reopen (persistence)', async () => {
